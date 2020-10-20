@@ -36,6 +36,10 @@ JRE是指java运行环境。用于解释执行Java的字节码文件。普通用
 
 JDK有两个版本分别是oracle jdk和open jdk，两个版本从功能上来说几乎没有区别，这里以oracle jdk的安装为例，打开java[官网](https://www.oracle.com/java/)，点击Download java，选择合适的版本进行下载JDK Download，推荐[Java SE 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)的版本，相比新版本较为稳定。
 
+
+以管理员的身份打开命令提示符cd到%JAVA_HOME%（用户安装路径）
+然后运行命令bin\jlink.exe --module-path jmods --add-modules java.desktop --output jre
+
 注意后缀.exe和.zip。推荐后者,解压即用，无需安装。为便于我们在DOS中调用使用，需要添加环境变量。且在后续如果需要进行版本切换，只需改变环境变量即可，无需卸载现有工具包。
 环境变量的配置：
 1. 配置环境变量：右击“我的电脑”-->"属性"-->"高级系统设置"-->"高级"-->"环境变量" 
